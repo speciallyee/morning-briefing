@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>거장 컨셉 전략</title>
+<meta name="claude:search" content="우라가미 구니오·워렌 버핏·스탠리 드러켄밀러·피터 린치의 투자 컨셉으로 세계 증시 국면을 읽는 주간 전략 리포트. 결론(공격·중립·방어)과 확신도, 공포탐욕 눈금, 국가별 우라가미 4계절 판정, 시장별 모멘텀 막대, 4인의 판단과 충돌 조정, 반증 신호를 한 페이지에 보여 준다. 흰 바탕에 에메랄드·분홍 블록을 쓴 약상자 같은 구성.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800&family=Schibsted+Grotesk:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#0b0b0b,#eef7f1);--mut:light-dark(#555,#9fb5a8);
+--em:#00a86b;--pk:#ffd6e0;--line:light-dark(#0b0b0b22,#ffffff22);--card:light-dark(#f6f6f4,#0a2219)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Schibsted Grotesk","Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 12px;font-weight:800}
+h2{font-size:clamp(22px,2.6vw,30px);line-height:1.15;margin:40px 0 14px;font-weight:800}
+h3{font-size:19px;margin:24px 0 8px}
+p,li{max-width:70ch}
+.hero{background:var(--em);color:#04140d}
+.hero .meta{font-size:14px;opacity:.85}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;align-items:start}
+.stance{font-size:clamp(56px,9vw,104px);font-weight:800;line-height:1;margin:8px 0}
+.conf{display:inline-block;background:#04140d;color:#fff;padding:4px 12px;border-radius:999px;font-size:14px}
+.lead{font-size:18px;max-width:60ch;margin-top:14px}
+.panel{background:#fff;color:#0b0b0b;border-radius:14px;padding:18px}
+.panel h3{margin-top:0}
+.fg{position:relative;height:18px;border-radius:9px;background:linear-gradient(90deg,#04140d,#ffd6e0 50%,#00a86b);margin:30px 0 8px}
+.fg i{position:absolute;top:-26px;transform:translateX(-50%);font-style:normal;font-weight:800;font-size:15px}
+.fg b{position:absolute;top:-6px;width:4px;height:30px;background:#0b0b0b;transform:translateX(-50%)}
+.fgl{display:flex;justify-content:space-between;font-size:13px;color:#555}
+.seasons{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px;margin-top:6px}
+.sea{border-radius:10px;padding:10px;font-size:13px;line-height:1.35;border:2px solid #04140d}
+.sea strong{display:block;font-size:16px}
+.s1{background:#00a86b;color:#04140d}.s2{background:#fff;color:#04140d;border-color:#00a86b}
+.s3{background:#ffd6e0;color:#04140d}.s4{background:#04140d;color:#fff}
+.pink{background:var(--pk);color:#0b0b0b}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.who div{background:#fff;border-radius:12px;padding:16px}
+.who strong{display:block;font-size:18px}
+.who span{font-size:24px;font-weight:800;color:#00804f}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:5.5em minmax(0,1fr) 4.2em;gap:8px;align-items:center;font-size:14px}
+.track{position:relative;height:14px;background:var(--card);border-radius:7px}
+.track u{position:absolute;top:0;bottom:0;border-radius:7px;text-decoration:none}
+.track .p{background:var(--em)}.track .n{background:#e85d75}
+.track::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+.num{text-align:end;font-variant-numeric:tabular-nums}
+.toc{display:flex;gap:16px;overflow-x:auto;padding-block:12px;border-bottom:1px solid var(--line);white-space:nowrap;font-size:14px}
+.toc a{color:inherit}
+blockquote{margin:0;padding:10px 14px;border-inline-start:4px solid var(--em);background:var(--card);font-size:14px}
+.scroll{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:8px;text-align:start;vertical-align:top}
+th{background:var(--card)}
+code{font-size:.9em;background:var(--card);padding:1px 4px;border-radius:4px;overflow-wrap:anywhere}
+.arch{display:flex;flex-wrap:wrap;gap:8px}.arch a{padding:8px 12px;border:1px solid var(--line);border-radius:8px;color:inherit;min-height:44px;display:inline-flex;align-items:center}
+footer{font-size:13px;color:var(--mut)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}
+.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;font-weight:700;white-space:normal}.stack td:empty{display:none}}
+</style></head><body>
+<header class="band hero"><div class="wrap grid">
+<div><div class="meta">거장 컨셉 전략 · 기준 데이터 2026-12-11 · 주간 업데이트</div>
+<h1>지금은 이 컨셉</h1><div class="stance">방어</div>
+<span class="conf">확신도 중간</span>
+<p class="lead">긴축 3국(US·EU·KR)의 유동성 축소 아래 자본 보전·현금 실탄 우선. 공포 구간 시장은 "관찰 목록"으로만 두고, 완화 전환이 확인된 뒤 분할하는 컨셉</p></div>
+<div class="panel"><h3>시장 온도 · 공포탐욕 35 (공포)</h3>
+<div class="fg"><i style="left:35%">35</i><b style="left:35%"></b></div>
+<div class="fgl"><span>극단 공포</span><span>중립</span><span>극단 탐욕</span></div>
+<p style="font-size:14px;margin:10px 0 14px">200일선 위 지수 24% · 1년 고점 대비 평균 -16.9% · 미국 다음 금리 결정 2027-01-29</p>
+<h3>우라가미 4계절 판정</h3><div class="seasons"><div class="sea s3"><strong>미국</strong>역금융장세 84<br>가을 · 긴축 하락</div><div class="sea s3"><strong>유럽</strong>역금융장세 66<br>가을 · 긴축 하락</div><div class="sea s4"><strong>중국</strong>역실적장세 75<br>겨울 · 실적 악화</div><div class="sea s3"><strong>한국</strong>역금융장세 75<br>가을 · 긴축 하락</div><div class="sea s3"><strong>일본 *</strong>역금융장세 86<br>가을 · 긴축 하락</div><div class="sea s2"><strong>인도 *</strong>실적장세 77<br>여름 · 실적 주도</div><div class="sea s3"><strong>베트남 *</strong>역금융장세 86<br>가을 · 긴축 하락</div><div class="sea s3"><strong>인도네시아 *</strong>역금융장세 88<br>가을 · 긴축 하락</div><div class="sea s3"><strong>중남미 *</strong>역금융장세 76<br>가을 · 긴축 하락</div></div>
+<p style="font-size:13px;margin:8px 0 0;color:#555">* 자체 경제지표가 없어 미국 지표로 대신 판단 (확신도 낮음)</p></div>
+</div></header>
+<section class="band pink"><div class="wrap"><h2 style="margin-top:0">네 사람의 판단</h2><div class="who"><div><strong>우라가미 구니오</strong><span>방어, 현금화 국면</span></div><div><strong>워렌 버핏</strong><span>중립, 실탄 유지</span></div><div><strong>스탠리 드러켄밀러</strong><span>방어, 팻 피치 대기</span></div><div><strong>피터 린치</strong><span>중립, 거시 과잉반응 제동</span></div></div></div></section>
+<section class="band"><div class="wrap grid">
+<div><h2 style="margin-top:0">누가 앞서 있나 · 12-1개월 모멘텀</h2><div class="bars"><div class="bar"><span>일본</span><div class="track"><u class="p" style="left:50%;width:24.1%"></u></div><span class="num">+19.6%</span></div><div class="bar"><span>유럽</span><div class="track"><u class="p" style="left:50%;width:13.3%"></u></div><span class="num">+10.8%</span></div><div class="bar"><span>중남미</span><div class="track"><u class="p" style="left:50%;width:11.9%"></u></div><span class="num">+9.7%</span></div><div class="bar"><span>미국</span><div class="track"><u class="p" style="left:50%;width:11.1%"></u></div><span class="num">+9.0%</span></div><div class="bar"><span>한국</span><div class="track"><u class="p" style="left:50%;width:3.8%"></u></div><span class="num">+3.1%</span></div><div class="bar"><span>베트남</span><div class="track"><u class="p" style="left:50%;width:3.5%"></u></div><span class="num">+2.8%</span></div><div class="bar"><span>인도</span><div class="track"><u class="n" style="left:46.3%;width:3.7%"></u></div><span class="num">-3.0%</span></div><div class="bar"><span>중국</span><div class="track"><u class="n" style="left:39.7%;width:10.3%"></u></div><span class="num">-8.4%</span></div><div class="bar"><span>인도네시아</span><div class="track"><u class="n" style="left:0.0%;width:50.0%"></u></div><span class="num">-40.7%</span></div></div>
+<p style="font-size:13px;color:var(--mut)">시장별 소속 지수 평균 · 현지 통화 · 최근 1개월 제외 12개월 수익률</p></div>
+<div><h2 style="margin-top:0">지난 리포트</h2><div class="arch"><a href="2026-12-11.html">2026-12-11 (이번 주)</a></div></div>
+</div></section>
+<main class="band" style="padding-top:0"><div class="wrap"><nav class="toc"><a href="#s0">0. 결론 한 장</a><a href="#s1">1. 국면 진단</a><a href="#s2">2. 4인의 판단</a><a href="#s3">3. 합의와 충돌</a><a href="#s4">4. 종합 전략 컨셉</a><a href="#s5">5. 무효화 조건·점검 신호</a><a href="#s6">6. 데이터 공백과 한계</a></nav><blockquote>기준 데이터 2026-12-11 · 추론 모델 opus 5.5 · 정보 제공용(매매 지시 아님) · 출처: concept_signals.json, knowledge/{uragami,buffett,druckenmiller,lynch}.md, <code>cli econ show</code></blockquote>
+<h2 id="s0">0. 결론 한 장</h2>
+<ul><li>국면: 미국 역금융장세 · 유럽 실적→역금융 전환기 · 중국 역실적장세 · 한국 역금융→역실적 전환기 (미국 대리 시장 JP·VN·ID·LATAM 역금융*, IN 실적장세*)</li><li>종합 컨셉: <strong>방어</strong> — 긴축 3국(US·EU·KR)의 유동성 축소 아래 자본 보전·현금 실탄 우선. 공포 구간 시장은 "관찰 목록"으로만 두고, 완화 전환이 확인된 뒤 분할하는 컨셉</li><li>근거 핵심: global.breadth_ma200=0.24, global.fear_greed=35(공포, 극단 아님), lenses.druckenmiller.liquidity=-0.83(축소), macro.US.hikes_6m=2</li><li>확신도: <strong>중간</strong> — 방향 신호(금리·폭·추세)는 한쪽으로 모였으나, EU·KR 은 점수 차 10점 미만 전환기이고 가치 지표(PER·시총/GDP)가 전부 공백</li><li>다음 분기점: 2026-12-17 ECB 예금금리 결정 → 2026-12-21 CN LPR → 2026-12-23 US 근원 PCE</li></ul>
+<h2 id="s1">1. 국면 진단</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>국가</th><th>스크립트 1·2위 (lenses.uragami.scores)</th><th>근거 신호</th><th>판정(검증 후)</th></tr></thead><tbody><tr><td data-l="국가">US</td><td data-l="스크립트 1·2위 (lenses.uragami.scores)">역금융 84 / 역실적 69 (차 15)</td><td data-l="근거 신호">policy_dir=긴축, hikes_6m=2, last_change=2026-12-10 인상 25bp, infl=3.7(infl_chg 0.0), core_infl=2.9(+0.3), growth=ISM 55.4(-0.1), labor_chg=-0.2, trend=하락, ma200_gap=-5.1</td><td data-l="판정(검증 후)"><strong>역금융장세</strong> — 경기 양호 속 긴축(P9). 단 11월 비농업 -6.0천명(econ show)·nfp_3m=79.5 로 고용 둔화 조짐 → 역실적 이행 경계</td></tr><tr><td data-l="국가">EU</td><td data-l="스크립트 1·2위 (lenses.uragami.scores)">역금융 66 / 실적 61 (차 5)</td><td data-l="근거 신호">policy_dir=긴축, hikes_6m=1, infl_chg=+0.4, growth=GDP 0.4(0.0), labor_chg=+0.2, real_rate=-1.2, ma200_gap=+0.8, above_ma200=0.67</td><td data-l="판정(검증 후)"><strong>전환기(실적→역금융)</strong> — P9 조건(infl_chg&gt;0·인상·성장 유지) 충족 중이나 가격은 아직 200일선 위</td></tr><tr><td data-l="국가">CN</td><td data-l="스크립트 1·2위 (lenses.uragami.scores)">역실적 75 / 역금융 62 (차 13)</td><td data-l="근거 신호">policy_dir=동결(cuts_6m=0), infl=0.6(-0.2), growth=PMI 49.4(+0.1), real_rate=2.4, mdd_1y=-25.2, from_high_1y=-22.7, trend=하락</td><td data-l="판정(검증 후)"><strong>역실적장세</strong> — 규칙5(금융장세 초입)는 cuts_6m≥1 미충족, 높은 실질금리 2.4 는 완화 여지</td></tr><tr><td data-l="국가">KR</td><td data-l="스크립트 1·2위 (lenses.uragami.scores)">역금융 75 / 역실적 69 (차 6)</td><td data-l="근거 신호">policy_dir=긴축(2026-11-26 인상), infl_chg=-0.1, growth=GDP 1.0(growth_chg 공백), mdd_1y=-48.3, from_high_1y=-43.4, trend=횡보/전환</td><td data-l="판정(검증 후)"><strong>전환기(역금융→역실적)</strong> — 물가 둔화 속 인상, 낙폭 극심(규칙4 쪽)</td></tr><tr><td data-l="국가">JP·VN·ID·LATAM*</td><td data-l="스크립트 1·2위 (lenses.uragami.scores)">역금융 76~88</td><td data-l="근거 신호">macro_ref=US(대리)</td><td data-l="판정(검증 후)">역금융장세* — 미국 유동성 대리라 확신도 낮음</td></tr><tr><td data-l="국가">IN*</td><td data-l="스크립트 1·2위 (lenses.uragami.scores)">실적 77 / 금융 67 (차 10)</td><td data-l="근거 신호">ma200_gap=+8.8, above_ma200=1.0, trend=상승, mom_12_1=-3.0</td><td data-l="판정(검증 후)">실적장세* — 대리 매크로, 모멘텀 꺾임으로 확신도 낮음</td></tr></tbody></table></div>
+<p>전체: global.avg_from_high_1y=-16.9, avg_vol_ratio=1.168, breadth_ma60=0.19, avg_ret_3m=-7.5. 21개 지수 중 200일선 위는 약 1/4. 우라가미 P3("반등은 긴축이 풀린 뒤")에 따르면 아직 긴축 해제 신호가 없어 바닥 판정은 이르다.</p>
+<h2 id="s2">2. 4인의 판단</h2>
+<p><strong>우라가미 구니오 — 방어, 현금화 국면</strong></p>
+<ul><li>판단: 주요 3국이 동시 인상 중이고 US 는 경기(ISM 55.4)가 아직 좋다 → 전형적 역금융장세. 신규 노출 축소, 보유 시 우량·방어 성격(P5·P6). CN 은 역실적장세라 서두르지 말고 분할 준비(P7).</li><li>근거: P2(긴축=역금융 스위치), P6(첫 인상부터 현금성 이동), P9(인플레 대응 긴축), 8절 규칙3·4·9.</li><li>사례 대응: 1989년 5월 일본 긴축 시작 → 실적 양호 속 주가 선행 하락(1989-12-29 고점 후 1990년 말 약 39% 하락, 다이와총연). 현재 US 의 "실적 양호+연속 인상"과 구조가 닮았다(규모 비교는 하지 않음).</li></ul>
+<p><strong>워렌 버핏 — 중립, 실탄 유지</strong></p>
+<ul><li>판단: fear_greed=35 는 공포지만 극단은 아니며, 가치 지표가 없어 "싸다"고 말할 근거가 약하다. US 는 긴축+core_infl 상승(+0.3)이라 지수 기대수익을 낮춰 본다(P6). 공포가 깊어질 때를 위한 현금 실탄 보유(P8).</li><li>안전마진 대리 후보(8절 규칙4): <strong>KR</strong>(from_high_3y=-43.4, ret_3y=+42.6, trend=횡보/전환 ≠ 하락) 만 조건 충족. JP·CN 은 trend=하락이라 미충족. ID 는 ret_3y=-26.7 → 가치 함정 주의. 비미국 시장은 그의 근거 밖이라 참고만(7절).</li><li>사례 대응: 1964~1981 금리 상승기 다우 횡보(P6, 1999 연설) 및 2024~2026 순매도·현금 축적. 2008년 "두려울 때 탐욕"(S&amp;P -37%)과는 공포 강도가 다르다.</li></ul>
+<p><strong>스탠리 드러켄밀러 — 방어, 팻 피치 대기</strong></p>
+<ul><li>판단: macro.US.policy_dir=긴축·hikes_6m=2 → 규칙1 위험 노출 축소. 스크립트 리더 EU 는 ma200_gap=+0.8·mom_12_1=+10.8 이나 유동성 우호 조건(규칙3)이 없고 ret_1m=-3.5·trend=하락이라 "집중 후보"로 보기 어렵다. IN 은 mom_12_1=-3.0 으로 탈락 → 리더 없음 → 현금(규칙4, P8). US vol_ratio=1.558 → 포지션 크기 축소(규칙6). KR·CN 은 mdd_1y 악화+추세 훼손(규칙5).</li><li>근거: P1, P4, P5, P8. 물가 높은데 연준이 긴축 중이므로 "정책 오류" 경계(P9, 규칙8)는 해당 없음.</li><li>사례 대응: 2022 긴축 국면(CNBC 2022) — 유동성 축소 시 위험 노출 축소.</li></ul>
+<p><strong>피터 린치 — 중립, 거시 과잉반응 제동</strong></p>
+<ul><li>판단: 거시 악화만으로 방어 전환하지 말라는 원칙(P5, 규칙1: fear_greed 낮음 + ret_3y&gt;0). IN 은 ret_3y=+22.2·trend=상승·above_ma200=1.0 → 대형 우량형 보유 편향(규칙2). CN 은 PMI growth_chg=+0.1·from_high_1y=-22.7 → 경기순환 회복 "관찰"(규칙4). ID 는 ret_1m=+1.55·횡보/전환 → 회생 후보 형식 충족이나 3년 체력 약함. breadth_ma200=0.24 라 넓은 분산 접근(P8) 조건은 미충족.</li><li>근거: P2, P4, P5, P9. 단, 6분류·PEG 는 개별 기업 기준이라 지수 적용은 가격 대리일 뿐(7절) → 낮은 확신도.</li><li>사례 대응: 1987 블랙먼데이 — 대량 현금화 없이 업종 조정(자동차↓ 금융↑), 연간 약 +1%(GuruFocus).</li></ul>
+<h2 id="s3">3. 합의와 충돌</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>쟁점</th><th>우라가미</th><th>버핏</th><th>드러켄밀러</th><th>린치</th><th>조정</th></tr></thead><tbody><tr><td data-l="쟁점">전체 노출</td><td data-l="우라가미">축소(P6)</td><td data-l="버핏">중립·실탄(P8)</td><td data-l="드러켄밀러">축소(P1)</td><td data-l="린치">중립 유지(P5)</td><td data-l="조정">방어 2 · 중립 2. 금리 방향(긴축 3국)과 폭(0.24)이 방어 쪽을 지지, fear_greed=35 는 "극단 공포" 문턱 미달 → <strong>단기(3~6개월) 방어, 장기 관찰 목록 유지</strong></td></tr><tr><td data-l="쟁점">공포 구간 매수 시점</td><td data-l="우라가미">긴축 해제 후(P3)</td><td data-l="버핏">공포 심화 시 분할(P3)</td><td data-l="드러켄밀러">추세 확인 후(P3)</td><td data-l="린치">기업 확인 시 상시(P9)</td><td data-l="조정">시간축 분리: 분할 착수 트리거를 "완화 전환 또는 fear_greed 극단 공포권" 중 먼저 오는 것으로 둠</td></tr><tr><td data-l="쟁점">KR</td><td data-l="우라가미">역금융→역실적, 분할 준비</td><td data-l="버핏">안전마진 대리 후보</td><td data-l="드러켄밀러">축소(mdd -48.3)</td><td data-l="린치">회생형 관찰</td><td data-l="조정">장기 가치 vs 단기 유동성 충돌. BOK 가 2026-11-26 인상 → 관찰 목록, 진입 컨셉은 BOK 동결·ma60_gap 회복 확인 후</td></tr><tr><td data-l="쟁점">EU</td><td data-l="우라가미">전환기(긴축+물가↑)</td><td data-l="버핏">관망</td><td data-l="드러켄밀러">상대 리더</td><td data-l="린치">관망</td><td data-l="조정">상대 강세(above_ma200=0.67, real_rate=-1.2)는 인정하되 ECB 12-17 결정이 분기점 → 조건부 확대 관찰</td></tr><tr><td data-l="쟁점">IN</td><td data-l="우라가미">실적장세*(대리)</td><td data-l="버핏">관망</td><td data-l="드러켄밀러">리더 아님(mom_12_1&lt;0)</td><td data-l="린치">보유 편향</td><td data-l="조정">유일한 상승 추세 시장. 모멘텀 둔화로 신규 확대보다 "상대 강세 관찰"</td></tr><tr><td data-l="쟁점">CN</td><td data-l="우라가미">역실적, 서두르지 말 것</td><td data-l="버핏">장기 체력 후보(추세 하락)</td><td data-l="드러켄밀러">약세 시장</td><td data-l="린치">순환 회복 관찰</td><td data-l="조정">완화 미착수(cuts_6m=0) → 축소 관찰, LPR 인하 시 재평가</td></tr></tbody></table></div>
+<h2 id="s4">4. 종합 전략 컨셉</h2>
+<ul><li>위험 노출 방향: <strong>방어</strong> (주식 노출을 늘리기보다 자본 보전·현금 실탄을 우선하는 컨셉)</li><li>시장별 관심도</li><li>비중 확대 관찰: <strong>IN</strong>(유일 상승 추세, above_ma200=1.0) · <strong>EU</strong>(상대 강세, 조건부 — ECB 결과 확인)</li><li>중립(관찰 목록): <strong>KR</strong>(가격 기반 안전마진 후보) · JP · VN · LATAM</li><li>축소 관찰: <strong>US</strong>(연속 인상·vol_ratio 1.558) · <strong>CN</strong>(역실적·완화 미착수) · <strong>ID</strong>(3년 체력 약함, 가치 함정 주의)</li><li>현금·분할 원칙</li><li>현금은 "기회를 위한 실탄"으로 본다(버핏 P8, 드러켄밀러 P8).</li><li>분할 착수는 ① 해당국 policy_dir 완화 전환 ② global.fear_greed 극단 공포권 진입 중 하나가 확인될 때 고려할 국면. 한 번에 들어가지 않고 여러 차례로 나누는 컨셉(우라가미 P7).</li><li>추세 훼손 시장의 "싸 보임"만으로 확대하지 않는다(드러켄밀러 P5·P6).</li><li>확신도 중간의 이유: 금리·폭·추세가 같은 방향(+) / EU·KR 전환기, 미국 대리 시장 5곳, 가치 지표 공백(−).</li></ul>
+<h2 id="s5">5. 무효화 조건·점검 신호</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>#</th><th>신호(필드명)</th><th>임계값</th><th>의미</th></tr></thead><tbody><tr><td data-l="#">1</td><td data-l="신호(필드명)">macro.US.policy_dir</td><td data-l="임계값">긴축 → 동결·완화 (2027-01-29 FOMC)</td><td data-l="의미">방어 컨셉의 핵심 전제 붕괴 → 중립 이상 재검토</td></tr><tr><td data-l="#">2</td><td data-l="신호(필드명)">global.breadth_ma200 · breadth_ma60</td><td data-l="임계값">둘 다 &gt; 0.5</td><td data-l="의미">폭 회복 = 하락 국면 종료 신호</td></tr><tr><td data-l="#">3</td><td data-l="신호(필드명)">global.fear_greed</td><td data-l="임계값">&lt; 20 (극단 공포)</td><td data-l="의미">버핏·린치 쪽 분할 착수 조건 강화</td></tr><tr><td data-l="#">4</td><td data-l="신호(필드명)">macro.CN.cuts_6m · markets.CN.trend</td><td data-l="임계값">≥1 (2026-12-21 LPR) &amp; trend 상승 전환</td><td data-l="의미">CN 금융장세 초입 후보 → 축소 관찰 철회</td></tr><tr><td data-l="#">5</td><td data-l="신호(필드명)">macro.EU.policy_dir · markets.EU.ma200_gap</td><td data-l="임계값">ECB 인상 지속 &amp; ma200_gap &lt; 0</td><td data-l="의미">EU 확대 관찰 철회 (반대로 동결 &amp; ma200_gap&gt;0 유지면 강화)</td></tr><tr><td data-l="#">6</td><td data-l="신호(필드명)">macro.US.core_infl_chg · macro.US.labor_chg</td><td data-l="임계값">근원 PCE(12-23) 하락 / 실업률 상승 전환(2027-01-08)</td><td data-l="의미">전자는 완화 기대(방어 완화), 후자는 역실적장세 이행(방어 유지·분할 준비)</td></tr></tbody></table></div>
+<p>다가오는 ★3: 2026-12-17 EU ECB 예금금리 · 2026-12-21 CN 1년 LPR · 2026-12-23 US 근원 PCE · 2027-01-06 EU HICP 속보 · 2027-01-08 US 비농업·실업률 · 2027-01-14 KR 기준금리 · 2027-01-29 US FOMC</p>
+<h2 id="s6">6. 데이터 공백과 한계</h2>
+<ul><li>공백: PER·PBR·EPS·배당·버핏 지수(시총/GDP)·신용 스프레드·장단기 금리차·환율·원자재·개별 종목·수급, 연준 대차대조표·QT 규모. → 버핏 P2·P5, 린치 P3, 우라가미 P4·P5 는 가격 기반 대리로만 판단했다.</li><li>macro.KR.growth_chg·labor_chg 공백 → KR 계절 판정 정밀도 낮음. EU·KR 경기는 GDP 전기비라 시차가 길다.</li><li>JP·VN·ID·LATAM·IN 은 자체 매크로 없이 US 유동성 대리(*) → 해당 시장 판정 확신도 낮음. AR_MERV 는 갱신 중단(2026-10-16)으로 제외.</li><li>시장 지표는 소속 지수 동일가중·현지통화 기준이라 환 효과와 집중도를 반영하지 못한다.</li><li>지식 베이스는 대부분 2차 자료 기반이며 원저 수치 일부가 "미확인"이다. 거장의 판단은 원칙의 의역 적용이지 그들의 실제 발언이 아니다.</li><li>본 문서는 프레임워크 분석이며 특정 종목·수량·가격의 매매 지시나 개인 맞춤 자문이 아니다.</li></ul></div></main>
+<footer class="band"><div class="wrap">거장들의 공개 저술·발언을 의역한 프레임워크로 지수·경제지표를 해석한 정보 정리이며, 특정 종목·시점의 매매 지시나 투자 자문이 아닙니다.
+학습 sonnet · 추론 opus 5.5 · 생성 2026-12-13 13:37</div></footer>
+</body></html>
